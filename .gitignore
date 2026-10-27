@@ -1,0 +1,12 @@
+# Keep secrets and large/unreviewed raw output out of commits
+.env
+.env.*
+!.env.example
+**/private-keys/**
+**/.secrets/**
+**/__pycache__/
+**/*.pyc
+**/test-logs/
+**/raw-logs/
+**/artifacts/
+**/cache/

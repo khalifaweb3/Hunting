@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Contract Bug Hunting"
+  short_description: "Authorized, evidence-led vulnerability research"
+  default_prompt: "Use $smart-contract-bug-hunting to investigate this authorized smart-contract bounty target using local-only tests and produce an evidence-backed report for my review."
